@@ -1,33 +1,49 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="HTML CSS Template" />
-    <meta name="keywords" content="template, html, css" />
-    <meta name="author" content="Your Name" />
-    <title>HTML CSS Template</title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="src/css/main.css" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico" />
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <!-- Navigation content here -->
-    </header>
-
-    <!-- Main Content -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine - Compra de Boletos</title>
+    <link rel="stylesheet" href="src/css/main.css">
+</head>
+<body>
     <main>
-      <!-- Main content here -->
+        <section class="container">
+            <h1>Bienvenido al Cine</h1>
+            
+            <form id="purchaseForm">
+                <div class="form-group">
+                    <label for="movie">Selecciona una película:</label>
+                    <select id="movie" required>
+                        <option value="">Elige una opción</option>
+                        <option value="accion">Acción</option>
+                        <option value="comedia">Comedia</option>
+                        <option value="terror">Terror</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Tu edad:</label>
+                    <input type="number" id="age" min="1" max="120" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="product">Selecciona un producto:</label>
+                    <select id="product" required>
+                        <option value="">Elige una opción</option>
+                        <option value="palomitas">Palomitas - 5€</option>
+                        <option value="refresco">Refresco - 3€</option>
+                        <option value="combo">Combo - 7€</option>
+                    </select>
+                </div>
+
+                <button type="submit">Comprar</button>
+            </form>
+
+            <section id="result" class="result"></section>
+        </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-      <!-- Footer content here -->
-    </footer>
-  </body>
+    <script src="src/js/main.js"></script>
+</body>
 </html>
